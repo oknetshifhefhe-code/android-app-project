@@ -1,6 +1,6 @@
 # Android App Project
 
-An Android mobile application built in Java, packaged with the compiled debug APK and main activity source code.
+An Android mobile application project built with **Java**, **C#**, **Visual Studio 2026**, and **XAMPP**, packaged with the compiled debug APK and main activity source code.
 
 ## Files Included
 - **`MainActivity.java`** – Main Java source file containing the app's core logic and UI handling.
@@ -8,8 +8,11 @@ An Android mobile application built in Java, packaged with the compiled debug AP
 
 ## Technologies Used
 - **Java**
+- **C#**
 - **Android SDK**
+- **Visual Studio 2026**
 - **Android Studio**
+- **XAMPP** (Local server & database environment)
 
 ## How to Install (APK)
 1. Download `app-debug.apk` from this repository onto an Android device.
